@@ -7,11 +7,11 @@ const CARD_WIDTH = 1080;
 const CARD_HEIGHT = 1620;
 const CARD_BORDER = 68;
 const COOLDOWN_MS = 60_000;
-const EVENT_DATE = "18 JULIO";
-const EVENT_LOCATION = "BUENOS AIRES";
+const EVENT_DATE = "8 AGOSTO";
+const EVENT_LOCATION = "LIMA";
 const EVENT_BRAND = "DEVIN";
 const EVENT_NAME = `${EVENT_BRAND} ${EVENT_LOCATION}`;
-const DEFAULT_EVENT_UNLOCK_AT = "2026-07-18T00:00:00-03:00";
+const DEFAULT_EVENT_UNLOCK_AT = "2026-08-08T00:00:00-05:00";
 const EVENT_UNLOCK_AT = process.env.NEXT_PUBLIC_EVENT_UNLOCK_AT ?? DEFAULT_EVENT_UNLOCK_AT;
 const DEV_UNLOCK_COOKIE = "platzi_dev_unlock";
 const DEVIN_INK = "#0F131C";
@@ -778,10 +778,10 @@ export default function PhotoCardStudio() {
           </div>
           <div className="space-y-4">
             <h1 className="text-5xl font-black leading-[0.92] tracking-[-0.06em] text-[#EAF0F9] sm:text-7xl">
-              Disponible el 18 de Julio
+              Disponible el 8 de Agosto
             </h1>
             <p className="mx-auto max-w-xl text-base leading-7 text-zinc-300 sm:text-lg">
-              La cámara y generación de cards se habilitarán automáticamente para Devin Buenos Aires Meetup.
+              La cámara y generación de cards se habilitarán automáticamente para Devin Lima Meetup.
             </p>
           </div>
 
@@ -809,7 +809,7 @@ export default function PhotoCardStudio() {
           >
             @ErasmoHernandez
           </a>
-          , con amor para Devin Buenos Aires Meetup ·{" "}
+          , con amor para Devin Lima Meetup ·{" "}
           <a
             href="https://erasmoh.dev"
             target="_blank"
@@ -832,10 +832,10 @@ export default function PhotoCardStudio() {
           </div>
           <div className="space-y-4">
             <h1 className="max-w-xl text-5xl font-black leading-[0.92] tracking-[-0.06em] text-[#EAF0F9] sm:text-7xl">
-              Devin Buenos Aires Meetup
+              Devin Lima Meetup
             </h1>
             <p className="max-w-lg text-base leading-7 text-zinc-300 sm:text-lg">
-              Usa la cámara frontal, captura tu foto y genera automáticamente un retrato 16-bit pixel con IA para tu card de Devin Buenos Aires Meetup.
+              Usa la cámara frontal, captura tu foto y genera automáticamente un retrato 16-bit pixel con IA para tu card de Devin Lima Meetup.
             </p>
           </div>
 
@@ -915,7 +915,7 @@ export default function PhotoCardStudio() {
               {capturedImage ? (
                 <Image
                   src={capturedImage}
-                  alt="Card final 16-bit de Devin Buenos Aires Meetup"
+                  alt="Card final 16-bit de Devin Lima Meetup"
                   fill
                   unoptimized
                   className="object-cover"
@@ -972,7 +972,7 @@ export default function PhotoCardStudio() {
         >
           @ErasmoHernandez
         </a>
-        , con amor para Devin Buenos Aires Meetup ·{" "}
+        , con amor para Devin Lima Meetup ·{" "}
         <a
           href="https://erasmoh.dev"
           target="_blank"

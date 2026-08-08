@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Devin Buenos Aires Meetup Card",
-  description: "Captura una foto y conviértela en una card 16-bit de Devin Buenos Aires Meetup.",
+  title: "Devin Lima Meetup Card",
+  description: "Captura una foto y conviértela en una card 16-bit de Devin Lima Meetup.",
 };
 
 export default function RootLayout({
