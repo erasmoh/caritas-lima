@@ -1,4 +1,4 @@
-# Caritas Devin Buenos Aires Meetup
+# Caritas Devin Lima Meetup
 
 Webapp Next.js 16 + React 19 + Tailwind 4 + Supabase (opcional) + IA (opcional). Ver `README.md` para detalles.
 

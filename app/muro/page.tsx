@@ -58,11 +58,11 @@ export default async function MuroPage() {
               "'Courier New', Courier, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace",
           }}
         >
-          MURO DEVIN BUENOS AIRES
+          MURO DEVIN LIMA
         </h1>
         <div className="shrink-0 bg-white p-2 shadow-[0_18px_55px_rgba(0,0,0,0.55)] sm:p-3">
           <Image
-            src="/qr-bsas.png"
+            src="/qr-lima.png"
             alt="QR para generar tu imagen"
             width={144}
             height={144}
@@ -87,7 +87,7 @@ export default async function MuroPage() {
         >
           @ErasmoHernandez
         </a>
-        , con amor para Devin Buenos Aires Meetup ·{" "}
+        , con amor para Devin Lima Meetup ·{" "}
         <a
           href="https://erasmoh.dev"
           target="_blank"

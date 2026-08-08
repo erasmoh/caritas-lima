@@ -7,11 +7,11 @@ const CARD_WIDTH = 1080;
 const CARD_HEIGHT = 1620;
 const CARD_BORDER = 68;
 const COOLDOWN_MS = 60_000;
-const EVENT_DATE = "18 JULIO";
-const EVENT_LOCATION = "BUENOS AIRES";
+const EVENT_DATE = "8 AGOSTO";
+const EVENT_LOCATION = "LIMA";
 const EVENT_BRAND = "DEVIN";
 const EVENT_NAME = `${EVENT_BRAND} ${EVENT_LOCATION}`;
-const DEFAULT_EVENT_UNLOCK_AT = "2026-07-18T00:00:00-03:00";
+const DEFAULT_EVENT_UNLOCK_AT = "2026-08-08T00:00:00-05:00";
 const EVENT_UNLOCK_AT = process.env.NEXT_PUBLIC_EVENT_UNLOCK_AT ?? DEFAULT_EVENT_UNLOCK_AT;
 const DEV_UNLOCK_COOKIE = "platzi_dev_unlock";
 const DEVIN_INK = "#0F131C";
@@ -32,7 +32,10 @@ const PIXEL_FONT: Record<string, string[]> = {
   "1": ["00100", "01100", "00100", "00100", "00100", "00100", "11111"],
   "2": ["01110", "10001", "00001", "00010", "00100", "01000", "11111"],
   "3": ["11110", "00001", "00001", "01110", "00001", "00001", "11110"],
+  "4": ["00010", "00110", "01010", "10010", "11111", "00010", "00010"],
+  "5": ["11111", "10000", "11110", "00001", "00001", "10001", "01110"],
   "6": ["00110", "01000", "10000", "11110", "10001", "10001", "01110"],
+  "7": ["11111", "00001", "00010", "00100", "01000", "01000", "01000"],
   "8": ["01110", "10001", "10001", "01110", "10001", "10001", "01110"],
   "9": ["01110", "10001", "10001", "01111", "00001", "00010", "11100"],
   A: ["01110", "10001", "10001", "11111", "10001", "10001", "10001"],
@@ -40,6 +43,8 @@ const PIXEL_FONT: Record<string, string[]> = {
   C: ["01111", "10000", "10000", "10000", "10000", "10000", "01111"],
   D: ["11110", "10001", "10001", "10001", "10001", "10001", "11110"],
   E: ["11111", "10000", "10000", "11110", "10000", "10000", "11111"],
+  F: ["11111", "10000", "10000", "11110", "10000", "10000", "10000"],
+  G: ["01111", "10000", "10000", "10011", "10001", "10001", "01110"],
   H: ["10001", "10001", "10001", "11111", "10001", "10001", "10001"],
   I: ["11111", "00100", "00100", "00100", "00100", "00100", "11111"],
   J: ["00111", "00010", "00010", "00010", "00010", "10010", "01100"],
@@ -49,6 +54,7 @@ const PIXEL_FONT: Record<string, string[]> = {
   N: ["10001", "11001", "10101", "10011", "10001", "10001", "10001"],
   O: ["01110", "10001", "10001", "10001", "10001", "10001", "01110"],
   P: ["11110", "10001", "10001", "11110", "10000", "10000", "10000"],
+  Q: ["01110", "10001", "10001", "10001", "10101", "10011", "01111"],
   R: ["11110", "10001", "10001", "11110", "10100", "10010", "10001"],
   S: ["01111", "10000", "10000", "01110", "00001", "00001", "11110"],
   T: ["11111", "00100", "00100", "00100", "00100", "00100", "00100"],
@@ -56,6 +62,7 @@ const PIXEL_FONT: Record<string, string[]> = {
   Ú: ["00100", "00000", "10001", "10001", "10001", "10001", "01110"],
   V: ["10001", "10001", "10001", "10001", "01010", "01010", "00100"],
   W: ["10001", "10001", "10001", "10101", "10101", "10101", "01010"],
+  X: ["10001", "10001", "01010", "00100", "01010", "10001", "10001"],
   Y: ["10001", "10001", "01010", "00100", "00100", "00100", "00100"],
   Z: ["11111", "00001", "00010", "00100", "01000", "10000", "11111"],
 };
@@ -713,7 +720,7 @@ export default function PhotoCardStudio() {
 
     const link = document.createElement("a");
     link.href = capturedImage;
-    link.download = "devin-buenos-aires-meetup-16bit-card.png";
+    link.download = "devin-lima-meetup-16bit-card.png";
     link.click();
   };
 
@@ -778,10 +785,10 @@ export default function PhotoCardStudio() {
           </div>
           <div className="space-y-4">
             <h1 className="text-5xl font-black leading-[0.92] tracking-[-0.06em] text-[#EAF0F9] sm:text-7xl">
-              Disponible el 18 de Julio
+              Disponible el 8 de Agosto
             </h1>
             <p className="mx-auto max-w-xl text-base leading-7 text-zinc-300 sm:text-lg">
-              La cámara y generación de cards se habilitarán automáticamente para Devin Buenos Aires Meetup.
+              La cámara y generación de cards se habilitarán automáticamente para Devin Lima Meetup.
             </p>
           </div>
 
@@ -809,7 +816,7 @@ export default function PhotoCardStudio() {
           >
             @ErasmoHernandez
           </a>
-          , con amor para Devin Buenos Aires Meetup ·{" "}
+          , con amor para Devin Lima Meetup ·{" "}
           <a
             href="https://erasmoh.dev"
             target="_blank"
@@ -832,10 +839,10 @@ export default function PhotoCardStudio() {
           </div>
           <div className="space-y-4">
             <h1 className="max-w-xl text-5xl font-black leading-[0.92] tracking-[-0.06em] text-[#EAF0F9] sm:text-7xl">
-              Devin Buenos Aires Meetup
+              Devin Lima Meetup
             </h1>
             <p className="max-w-lg text-base leading-7 text-zinc-300 sm:text-lg">
-              Usa la cámara frontal, captura tu foto y genera automáticamente un retrato 16-bit pixel con IA para tu card de Devin Buenos Aires Meetup.
+              Usa la cámara frontal, captura tu foto y genera automáticamente un retrato 16-bit pixel con IA para tu card de Devin Lima Meetup.
             </p>
           </div>
 
@@ -915,7 +922,7 @@ export default function PhotoCardStudio() {
               {capturedImage ? (
                 <Image
                   src={capturedImage}
-                  alt="Card final 16-bit de Devin Buenos Aires Meetup"
+                  alt="Card final 16-bit de Devin Lima Meetup"
                   fill
                   unoptimized
                   className="object-cover"
@@ -972,7 +979,7 @@ export default function PhotoCardStudio() {
         >
           @ErasmoHernandez
         </a>
-        , con amor para Devin Buenos Aires Meetup ·{" "}
+        , con amor para Devin Lima Meetup ·{" "}
         <a
           href="https://erasmoh.dev"
           target="_blank"
